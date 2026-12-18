@@ -120,6 +120,8 @@ section{scroll-margin-top:64px}
 .dedication p{margin:0;font-family:'Amiri Quran',serif;font-size:clamp(16px,5.7vw,46px);max-width:100%;
   line-height:1.75;color:var(--green);white-space:nowrap}
 .dedication .orn{margin:0}
+.dedication .paren{display:inline-block;unicode-bidi:isolate;direction:ltr}
+.dedication .paren.flip{transform:scaleX(-1)}
 .main-options{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 2px 4px}
 .main-options a{background:linear-gradient(180deg,var(--green),var(--green2));border:1.5px solid var(--gold);
   border-radius:14px;padding:12px 10px 14px;text-align:center;text-decoration:none;color:#f3e9cd;box-shadow:var(--shadow)}
@@ -191,7 +193,7 @@ body.reader-open{overflow:hidden}
 <main class="wrap">
   <div class="dedication" id="dedication">
     <div class="orn">✦ ✦ ✦</div>
-    <p id="dedicationText">( صدقة جارية للسيدة فاطمة الزهراني )</p>
+    <p id="dedicationText"><span class="paren flip" aria-hidden="true">(</span> صدقة جارية للسيدة فاطمة الزهراني <span class="paren" aria-hidden="true">(</span></p>
   </div>
   <nav class="main-options" aria-label="أقسام المكتبة الإسلامية">
     <a href="#mushaf"><span class="opt-name">المصحف</span><span class="opt-sub">٦٠٤ صفحات كاملة</span></a>
